@@ -1,7 +1,7 @@
 # core
 
 pandas==1.5.3
-
+pyarrow==17.0.0
 scipy==1.10.1
 joblib==1.2.0
 numpy==1.26.4
